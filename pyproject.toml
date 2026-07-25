@@ -1,0 +1,17 @@
+[project]
+name = "linecount-cli"
+version = "0.1.0"
+description = "Count code, comment and blank lines across a source tree."
+authors = [{ name = "ze74rsh" }]
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+linecount = "linecount.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["linecount"]
